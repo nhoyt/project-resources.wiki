@@ -1,6 +1,6 @@
 ## Requirements
 
-* List of Headings (H1-H6 and [role="heading"] elements)
+* List of Headings (H1–H6 and [role="heading"] elements)
 * Heading levels 1–6
 * Accessible name
 * Create Grid control to display heading information
