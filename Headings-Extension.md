@@ -1,6 +1,6 @@
 ## Requirements
 
-* List of headings: h1–h6 and [role="heading"] elements
+* List of headings: h1–h6 and [role="heading"][aria-level="n"] elements
 * Limit to heading levels 1 through 6
 
 * Create grid control to display heading information
