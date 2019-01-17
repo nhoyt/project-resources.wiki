@@ -1,9 +1,11 @@
 ## Requirements
 
-* List of Headings (H1–H6 and [role="heading"] elements)
-* Heading levels 1–6
-* Accessible name
-* Create Grid control to display heading information
+* List of Headings (h1–h6 and [role="heading"] elements)
+* Limit to heading levels 1–6
+
+* Create grid control to display heading information
+* Create a dialog or overlay box to display grid and other content
+
+* Display level and accessible name
 * Highlight headings on page (e.g. visual highlighting and scroll-to feature)
   when user clicks on appropriate grid cell
-* Will need to create some sort of dialog box/overlay to display grid and other content
