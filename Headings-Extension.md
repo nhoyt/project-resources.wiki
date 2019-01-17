@@ -1,7 +1,7 @@
 ## Requirements
 
-* List of Headings (h1–h6 and [role="heading"] elements)
-* Limit to heading levels 1–6
+* List of headings: h1–h6 and [role="heading"] elements
+* Limit to heading levels 1 through 6
 
 * Create grid control to display heading information
 * Create a dialog or overlay box to display grid and other content
