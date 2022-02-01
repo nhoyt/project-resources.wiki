@@ -8,7 +8,7 @@ A *navigation menu* is defined as an ordered list of *top-level menu buttons*, e
 
 A *submenu* is an ordered list of menu items, each of which is either a link to another page, or a *submenu button* that controls a sub-submenu. The latter typically includes a visual indicator, such as a right-pointing chevron icon, to show that it controls (opens and closes) a submenu.
 
-In the disclosure pattern, a submenu is hidden by default, an only becomes visible when its control button is activated.
+In the disclosure pattern, a submenu is hidden by default, and only becomes visible when its control button is activated.
 
 Generic format: “As a ____, I want to ____, so that / in order to ____”
 
