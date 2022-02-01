@@ -2,7 +2,7 @@
 
 Essential use cases (aka user stories) for disclosure navigation menu
 
-Generic format: As a ____, I want to ____, so that / in order to ____.
+Generic format: “As a ____, I want to ____, so that / in order to ____”
 
 As a keyboard-only user, I want to ...
 
