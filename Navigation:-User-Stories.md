@@ -4,18 +4,18 @@ Essential use cases for disclosure navigation menu (aka user stories)
 
 Generic format: As a ____, I want to ____, so that / in order to ____.
 
-As a user, I want to ...
+As a keyboard-only user, I want to ...
 
 1. select/navigate to the first menu button in the main menubar
     * in order to explore the contents of the navigation menus from the top level
     * so that I can drill down into its submenu in order to select/navigate to one of its links (menu items)
 
 1. open the submenu of the menu button I have navigated to (am currently on)
-    * so that I can view its submenu items
+    * so that I can examine its submenu items
     * in order to select/navigate to one of its links
 
 1. navigate to another menu button from the menu button I am currently on (currently selected menu button)
-    * so that I can view its submenu items
+    * so that I can examine its submenu items
     * in order to select/navigate to one of its links
 
 1. close the submenu I am currently in and navigate from my previous position (before I navigated into the submenu)
