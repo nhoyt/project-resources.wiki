@@ -1,8 +1,14 @@
 ## Navigation Menu
 
-Essential use cases (aka user stories) for navigation menu component
+Essential use cases (aka user stories) for the navigation menu component
+
+### Background
+
+A navigation menu is defined as having an ordered list of top-level menu buttons, each of which consists of either a simple button with a label that controls a submenu, or a split button that contains both a label, which serves as a link to another page, and an icon button (usually a downward-pointing chevron) that controls a submenu.
 
 Generic format: “As a ____, I want to ____, so that / in order to ____”
+
+### Stories
 
 As a keyboard-only user, I want to ...
 
