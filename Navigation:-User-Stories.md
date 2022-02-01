@@ -2,7 +2,9 @@
 
 Essential use cases for disclosure navigation menu (aka user stories)
 
-As a user, I want to ____, so that / in order to ____
+Generic format: As a ____, I want to ____, so that / in order to ____.
+
+As a user, I want to ...
 
 1. select/navigate to the first menu button in the main menubar
    a. in order to explore the contents of the navigation menus from the top level
