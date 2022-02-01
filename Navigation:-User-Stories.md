@@ -1,6 +1,6 @@
 ## Navigation Menu
 
-Essential use cases (aka user stories) for disclosure navigation menu
+Essential use cases (aka user stories) for navigation menu component
 
 Generic format: “As a ____, I want to ____, so that / in order to ____”
 
