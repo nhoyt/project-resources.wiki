@@ -12,7 +12,7 @@ In the ARIA disclosure pattern, a submenu is hidden by default, and only becomes
 
 Generic format: “As a ____, I want to ____, so that / in order to ____”
 
-### Stories
+### User Stories
 
 As a keyboard-only user, I want to ...
 
