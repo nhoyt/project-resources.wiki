@@ -1,14 +1,14 @@
 ## Navigation Menu
 
-Essential use cases (aka user stories) for the disclosure pattern navigation menu component
+Essential use cases (aka user stories) for the navigation menu component
 
 ### Background
 
-A *navigation menu* is defined as an ordered list of *top-level menu buttons*, each of which consists of either a simple button with a label that controls a submenu, or a *split button* that contains both a label, which serves as a link to another page, and an *icon button* (usually a downward-pointing chevron) that controls a submenu.
+A *navigation menu* is defined as a list of *top-level menu buttons*, each of which consists of either a simple button with a label that controls a submenu, or a *split button* that contains both a label, which serves as a link to another page, and an *icon button* (typically a downward-pointing chevron) that controls a submenu.
 
 A *submenu* is an ordered list of menu items, each of which is either a link to another page, or a *submenu button* that controls a sub-submenu. The latter typically includes a visual indicator, such as a right-pointing chevron icon, to show that it controls (opens and closes) a submenu.
 
-In the disclosure pattern, a submenu is hidden by default, and only becomes visible when its control button is activated.
+In the ARIA disclosure pattern, a submenu is hidden by default, and only becomes visible when its control button is activated.
 
 Generic format: “As a ____, I want to ____, so that / in order to ____”
 
