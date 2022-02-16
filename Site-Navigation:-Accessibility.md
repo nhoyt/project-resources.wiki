@@ -10,6 +10,8 @@ Links within the submenu panels are included in the tab order when the panel is 
 
 Pressing the Escape key closes the submenu and restores focus to the parent menu item.
 
+### Implementation Details
+
 <table>
 <thead>
 <tr><th>Key</th><th>Action</th></tr>
@@ -110,3 +112,19 @@ Pressing the Escape key closes the submenu and restores focus to the parent menu
 
 ## Screen Reader Support
 
+### ARIA Properties and States
+
+<table>
+<thead>
+<tr><th>Attribute</th><th>Element</th><th>Usage</th></tr>
+</thead>
+<tbody>
+
+<tr>
+<td>aria-controls="IDREF"</td>
+<td>button</td>
+<td>The disclosure button controls visibility of the container identified by the IDREF value.</td>
+</tr>
+
+</tbody>
+</table>
