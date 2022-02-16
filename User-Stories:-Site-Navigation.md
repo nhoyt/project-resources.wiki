@@ -16,7 +16,7 @@ In the ARIA disclosure pattern, a submenu is hidden by default, and only becomes
 
 * A *submenu* is also known as a *dropdown*.
 
-* Generic format for user stories: “As a ______ , I want to ______ , so that / in order to ______ ”
+* Generic format for user stories: “As a ______ , I want to ______ , so that / in order to ______ .”
 
 ### User Stories
 
@@ -55,6 +55,16 @@ As a keyboard-only user, I want to ...
 <td>`Space` or `Enter`</td>
 </tr>
 
+<tr>
+<td>If focus is on a link:
+<ul>
+<li>If any link has aria-current set, removes it.</li>
+<li>Sets aria-current="page" on the focused link.</li>
+<li>Activates the focused link.</li>
+</ul>
+</td>
+<td>`Space` or `Enter`</td>
+</tr>
 
 </tbody>
 </table>
