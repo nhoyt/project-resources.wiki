@@ -121,10 +121,29 @@ Pressing the Escape key closes the submenu and restores focus to the parent menu
 <tbody>
 
 <tr>
+<td>aria-expanded="false"</td>
+<td>button</td>
+<td></td>
+</tr>
+
+<tr>
+<td>aria-expanded="true"</td>
+<td>button</td>
+<td>The disclosure button controls visibility of the container identified by the IDREF value.</td>
+</tr>
+
+<tr>
 <td>aria-controls="IDREF"</td>
 <td>button</td>
 <td>The disclosure button controls visibility of the container identified by the IDREF value.</td>
 </tr>
+
+<tr>
+<td>aria-controls="IDREF"</td>
+<td>button</td>
+<td>The disclosure button controls visibility of the container identified by the IDREF value.</td>
+</tr>
+
 
 </tbody>
 </table>
