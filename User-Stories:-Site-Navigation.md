@@ -41,7 +41,7 @@ As a keyboard-only user, I want to ...
 <tbody>
 <tr>
 <td>Move keyboard focus among top-level buttons, and if a dropdown is open, into and through links in the dropdown.</td>
-<td>`Tab`, `Shift + Tab`</td>
+<td>`Tab`<br>`Shift + Tab`</td>
 </tr>
 </tbody>
 </table>
