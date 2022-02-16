@@ -16,7 +16,7 @@ In the ARIA disclosure pattern, a submenu is hidden by default, and only becomes
 
 * A *submenu* is also known as a *dropdown*.
 
-* Generic format for user stories: “As a _____ , I want to _____ , so that / in order to _____ .”
+* Generic format for user stories: “As a ____ , I want to ____ , so that / in order to ____ .”
 
 ### User Stories
 
