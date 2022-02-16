@@ -2,8 +2,9 @@
 
 The navigation component supports keyboard interaction modeled after the behavior described in the [WAI-ARIA Navigation Menu design pattern](https://w3c.github.io/aria-practices/examples/disclosure/disclosure-navigation.html), which respects users' general expectations for the behavior of links in a global navigation. To this end, the implementation permits tab focus on each of the top-level menu items.
 
+The implementation also adds a few keyboard enhancements using cursor keys which are based on users' expectations for the behavior of menus as described in the [ARIA Menu or Menu Bar pattern](https://w3c.github.io/aria-practices/#menu).
 
-When one of the menu items has focus, pressing the Enter key, Spacebar, Down Arrow or Up Arrow will open the submenu panel (dropdown), and pressing the Left or Right arrow key will shift focus to the adjacent menu item.
+When one of the menu items has focus, pressing the Enter key, Spacebar, Down Arrow or Up Arrow will open the submenu panel (dropdown), and pressing the Left or Right arrow key will shift focus to the adjacent (previous or next) menu item.
 
 Links within the submenu panels are included in the tab order when the panel is open. They can also be navigated with the cursor keys (Down Arrow, Up Arrow, Home and End).
 
