@@ -10,7 +10,13 @@ A *submenu* is an ordered list of menu items, each of which is either a link to 
 
 In the ARIA disclosure pattern, a submenu is hidden by default, and only becomes visible when its control button is activated.
 
-Generic format: “As a ____, I want to ____, so that / in order to ____”
+### Notes
+
+A *top-level menu button* is also known as a *disclosure button*.
+
+A *submenu* is also known as a *dropdown*.
+
+Generic format for user strories: “As a ____, I want to ____, so that / in order to ____”
 
 ### User Stories
 
