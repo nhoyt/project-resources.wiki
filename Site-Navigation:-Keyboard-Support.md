@@ -12,16 +12,16 @@
 
 <tr>
 <td>`Space` or `Enter`</td>
-<td>If focus is on a disclosure button, activates the button, which toggles the visibility of the dropdown.</td>
-</tr>
-
-<tr>
-<td>`Space` or `Enter`</td>
-<td>If focus is on a link:
+<td>
+<ul>
+<li>If focus is on a disclosure button, activates the button, which toggles the visibility of the dropdown.</li>
+<li>If focus is on a link:
 <ul>
 <li>If any link has `aria-current` set, removes it.</li>
 <li>Sets `aria-current="page"` on the focused link.</li>
 <li>Activates the focused link.</li>
+</ul>
+</li>
 </ul>
 </td>
 </tr>
