@@ -11,7 +11,7 @@
 </tr>
 
 <tr>
-<td valign="top">`Space` or `Enter`</td>
+<td>`Space` or `Enter`</td>
 <td>
 <ul>
 <li>If focus is on a disclosure button, activates the button, which toggles the visibility of the dropdown.</li>
@@ -32,13 +32,25 @@
 </tr>
 
 <tr>
-<td></td>
-<td></td>
+<td>`Down Arrow`</td>
+<td>
+<ul>
+<li>If focus is on a button and its dropdown is collapsed, opens the dropdown and moves focus to the first link in the dropdown.</li.
+<li>If focus is on a button and its dropdown is expanded, moves focus to the first link in the dropdown.</li>
+<li>If focus is on a link, and it is not the last link, moves focus to the next link.</li>
+</ul>
+</td>
 </tr>
 
 <tr>
-<td></td>
-<td></td>
+<td>`Up Arrow`</td>
+<td>
+<ul>
+<li>If focus is on a button and its dropdown is collapsed, opens the dropdown and moves focus to the last link in the dropdown.</li.
+<li>If focus is on a button and its dropdown is expanded, moves focus to the last link in the dropdown.</li>
+<li>If focus is on a link, and it is not the first link, moves focus to the previous link.</li>
+</ul>
+</td>
 </tr>
 
 <tr>
