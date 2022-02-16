@@ -161,6 +161,6 @@ The WAI-ARIA Roles, Properties and States used in this implementation are also b
 
 ## Attributions
 
-Much of the explanatory information in this document is borrowed from the [Accessible Mega Menu](https://adobe-accessibility.github.io/Accessible-Mega-Menu/) example.
+Much of the explanatory information in this document is borrowed from Adobe's [Accessible Mega Menu](https://adobe-accessibility.github.io/Accessible-Mega-Menu/) example.
 
 Implementation details (information in the above tables) is based on, with some modifications, the [WAI-ARIA Navigation Menu design pattern](https://w3c.github.io/aria-practices/examples/disclosure/disclosure-navigation.html).
