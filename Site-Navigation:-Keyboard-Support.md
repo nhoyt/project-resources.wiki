@@ -11,7 +11,7 @@
 </tr>
 
 <tr>
-<td>`Space` or `Enter`</td>
+<td valign="top">`Space` or `Enter`</td>
 <td>
 <ul>
 <li>If focus is on a disclosure button, activates the button, which toggles the visibility of the dropdown.</li>
