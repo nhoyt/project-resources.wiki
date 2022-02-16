@@ -31,3 +31,15 @@ As a keyboard-only user, I want to ...
 1. close the submenu I am currently in and navigate from my previous position (before I navigated into the submenu)
     * so that I can navigate to another (top level) menu button
     * in order to navigate beyond the menubar (i.e. out of the navigation menu and into the page)
+
+## Keyboard Support
+
+<table>
+<thead>
+<tr><th>Action</th><th>Key</th></tr>
+</thead>
+<tbody>
+<tr></tr>
+</tbody>
+</table>
+
