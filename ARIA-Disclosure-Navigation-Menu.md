@@ -8,7 +8,7 @@ The proposed interaction design choices for 'navigation' at the device level (ke
 
 * Since this set of disclosure buttons controls visibility of navigation links for a particular web site, the list that contains them is wrapped in a `navigation landmark` with the website name as its ARIA label.
 
-* Inside the `navigation landmark`, the menu hierarchy is marked up as an `unordered list`. The semantics of the list structure communicates the hierarchy of the navigation system to assistive technology users.
+* Inside the `navigation landmark`, the menu hierarchy is marked up as a set of `unordered lists`. The semantics of the list structure communicates the hierarchy of the navigation system to assistive technology users.
 
 * The top-level set of buttons is in a list of with n items, and the set of links controlled by each button is contained within a list nested inside the item with the controlling button.
 
