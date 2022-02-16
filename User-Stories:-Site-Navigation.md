@@ -39,7 +39,10 @@ As a keyboard-only user, I want to ...
 <tr><th>Action</th><th>Key</th></tr>
 </thead>
 <tbody>
-<tr></tr>
+<tr>
+<td>Move keyboard focus among top-level buttons, and if a dropdown is open, into and through links in the dropdown.</td>
+<td>`Tab`, `Shift + Tab`</td>
+</tr>
 </tbody>
 </table>
 
