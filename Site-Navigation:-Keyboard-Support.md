@@ -35,7 +35,7 @@
 <td>`Down Arrow`</td>
 <td>
 <ul>
-<li>If focus is on a button and its dropdown is collapsed, opens the dropdown and moves focus to the first link in the dropdown.</li.
+<li>If focus is on a button and its dropdown is collapsed, opens the dropdown and moves focus to the first link in the dropdown.</li>
 <li>If focus is on a button and its dropdown is expanded, moves focus to the first link in the dropdown.</li>
 <li>If focus is on a link, and it is not the last link, moves focus to the next link.</li>
 </ul>
@@ -46,7 +46,7 @@
 <td>`Up Arrow`</td>
 <td>
 <ul>
-<li>If focus is on a button and its dropdown is collapsed, opens the dropdown and moves focus to the last link in the dropdown.</li.
+<li>If focus is on a button and its dropdown is collapsed, opens the dropdown and moves focus to the last link in the dropdown.</li>
 <li>If focus is on a button and its dropdown is expanded, moves focus to the last link in the dropdown.</li>
 <li>If focus is on a link, and it is not the first link, moves focus to the previous link.</li>
 </ul>
@@ -54,7 +54,34 @@
 </tr>
 
 <tr>
+<td>`Right Arrow`</td>
+<td>
+<ul>
+<li>If focus is on a button and its dropdown is collapsed, moves focus to the next button.</li>
+<li>If focus is on a button and its dropdown is expanded, closes the dropdown and moves focus to the next button.</li>
+<li>If focus is on a link in a dropdown, closes the dropdown and moves focus to the next button.</li>
+</ul>
+</td>
+</tr>
+
+<tr>
+<td>`Left Arrow`</td>
+<td>
+<ul>
+<li>If focus is on a button and its dropdown is collapsed, moves focus to the previous button.</li>
+<li>If focus is on a button and its dropdown is expanded, closes the dropdown and moves focus to the previous button.</li>
+<li>If focus is on a link in a dropdown, closes the dropdown and moves focus to the previous button.</li>
+</ul>
+</td>
+</tr>
+
+<tr>
+<td>`Right Arrow`</td>
 <td></td>
+</tr>
+
+<tr>
+<td>`Right Arrow`</td>
 <td></td>
 </tr>
 
