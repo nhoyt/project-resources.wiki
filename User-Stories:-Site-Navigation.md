@@ -66,6 +66,26 @@ As a keyboard-only user, I want to ...
 <td>`Space` or `Enter`</td>
 </tr>
 
+<tr>
+<td>If a dropdown is open, closes it and sets focus on the button that controls that dropdown.</td>
+<td>`Escape`</td>
+</tr>
+
+<tr>
+<td></td>
+<td></td>
+</tr>
+
+<tr>
+<td></td>
+<td></td>
+</tr>
+
+<tr>
+<td></td>
+<td></td>
+</tr>
+
 </tbody>
 </table>
 
