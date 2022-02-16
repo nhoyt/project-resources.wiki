@@ -121,29 +121,38 @@ Pressing the Escape key closes the submenu and restores focus to the parent menu
 <tbody>
 
 <tr>
+<td>aria-controls="IDREF"</td>
+<td>button</td>
+<td>The disclosure button controls visibility of the container identified by the IDREF value.</td>
+</tr>
+
+<tr>
 <td>aria-expanded="false"</td>
 <td>button</td>
-<td></td>
+<td>
+<ul>
+<li>Indicates that the container controlled by the disclosure button is hidden.</li>
+<li>CSS attribute selectors (e.g. [aria-expanded="false"]) are used to synchronize the visual states with the value of the aria-expanded attribute.</li>
+</ul>
+</td>
 </tr>
 
 <tr>
 <td>aria-expanded="true"</td>
 <td>button</td>
-<td>The disclosure button controls visibility of the container identified by the IDREF value.</td>
+<td>
+<ul>
+<li>Indicates that the container controlled by the disclosure button is visible.</li>
+<li>CSS attribute selectors (e.g. [aria-expanded="true"]) are used to synchronize the visual states with the value of the aria-expanded attribute.</li>
+</ul>
+</td>
 </tr>
 
 <tr>
-<td>aria-controls="IDREF"</td>
-<td>button</td>
-<td>The disclosure button controls visibility of the container identified by the IDREF value.</td>
+<td>aria-current="page"</td>
+<td>a</td>
+<td>Indicates that the page referenced by the link is currently displayed.</td>
 </tr>
-
-<tr>
-<td>aria-controls="IDREF"</td>
-<td>button</td>
-<td>The disclosure button controls visibility of the container identified by the IDREF value.</td>
-</tr>
-
 
 </tbody>
 </table>
