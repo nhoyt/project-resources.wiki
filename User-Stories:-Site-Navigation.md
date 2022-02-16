@@ -43,6 +43,13 @@ As a keyboard-only user, I want to ...
 <td>Move keyboard focus among top-level buttons, and if a dropdown is open, into and through links in the dropdown.</td>
 <td>`Tab`<br>`Shift&nbsp;+&nbsp;Tab`</td>
 </tr>
+
+<tr>
+<td>If focus is on a disclosure button, activate the button, which toggles the visibility of the dropdown.</td>
+<td>`Space` or `Enter`</td>
+</tr>
+
+
 </tbody>
 </table>
 
