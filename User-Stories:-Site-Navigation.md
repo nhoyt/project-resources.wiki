@@ -12,7 +12,7 @@ In the ARIA disclosure pattern, a submenu is hidden by default, and only becomes
 
 ### Notes
 
-A *top-level menu button* is also known as a *disclosure button*.
+A *menu button*, whether top-level or within a submenu, is also known as a *disclosure button*.
 
 A *submenu* is also known as a *dropdown*.
 
