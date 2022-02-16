@@ -6,12 +6,12 @@
 </thead>
 <tbody>
 <tr>
-<td>`Tab`<br>`Shift&nbsp;+&nbsp;Tab`</td>
+<td>Tab<br>Shift&nbsp;+&nbsp;Tab</td>
 <td>Moves keyboard focus among top-level buttons, and if a dropdown is open, into and through links in the dropdown.</td>
 </tr>
 
 <tr>
-<td>`Space` or `Enter`</td>
+<td>Space or Enter</td>
 <td>
 <ul>
 <li>If focus is on a disclosure button, activates the button, which toggles the visibility of the dropdown.</li>
@@ -27,12 +27,12 @@
 </tr>
 
 <tr>
-<td>`Escape`</td>
+<td>Escape</td>
 <td>If a dropdown is open, closes it and sets focus on the button that controls that dropdown.</td>
 </tr>
 
 <tr>
-<td>`Down Arrow`</td>
+<td>Down Arrow</td>
 <td>
 <ul>
 <li>If focus is on a button and its dropdown is collapsed, opens the dropdown and moves focus to the first link in the dropdown.</li>
@@ -43,7 +43,7 @@
 </tr>
 
 <tr>
-<td>`Up Arrow`</td>
+<td>Up Arrow</td>
 <td>
 <ul>
 <li>If focus is on a button and its dropdown is collapsed, opens the dropdown and moves focus to the last link in the dropdown.</li>
@@ -54,7 +54,7 @@
 </tr>
 
 <tr>
-<td>`Right Arrow`</td>
+<td>Right Arrow</td>
 <td>
 <ul>
 <li>If focus is on a button and its dropdown is collapsed, moves focus to the next button.</li>
@@ -65,7 +65,7 @@
 </tr>
 
 <tr>
-<td>`Left Arrow`</td>
+<td>Left Arrow</td>
 <td>
 <ul>
 <li>If focus is on a button and its dropdown is collapsed, moves focus to the previous button.</li>
@@ -76,13 +76,23 @@
 </tr>
 
 <tr>
-<td>`Right Arrow`</td>
-<td></td>
+<td>Home (optional)</td>
+<td>
+<ul>
+<li>If focus is on a button, and it is not the first button, moves focus to the first button.</li>
+<li>If focus is on a link, and it is not the first link, moves focus to the first link.</li>
+</ul>
+</td>
 </tr>
 
 <tr>
-<td>`Right Arrow`</td>
-<td></td>
+<td>End (optional)</td>
+<td>
+<ul>
+<li>If focus is on a button, and it is not the last button, moves focus to the last button.</li>
+<li>If focus is on a link, and it is not the last link, moves focus to the last link.</li>
+</ul>
+</td>
 </tr>
 
 </tbody>
