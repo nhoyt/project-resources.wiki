@@ -58,8 +58,8 @@ As a keyboard-only user, I want to ...
 <tr>
 <td>If focus is on a link:
 <ul>
-<li>If any link has aria-current set, removes it.</li>
-<li>Sets aria-current="page" on the focused link.</li>
+<li>If any link has `aria-current` set, removes it.</li>
+<li>Sets `aria-current="page"` on the focused link.</li>
 <li>Activates the focused link.</li>
 </ul>
 </td>
