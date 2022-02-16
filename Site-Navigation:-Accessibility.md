@@ -1,5 +1,13 @@
 ## Keyboard Support
 
+The navigation component supports keyboard interaction modeled after the behavior described in the WAI-ARIA Navigation Menu design pattern, which respects users' general expectations for the behavior of links in a global navigation. To this end, the implementation permits tab focus on each of the top-level menu items.
+
+When one of the menu items has focus, pressing the Enter key, Spacebar or Down arrow will open the submenu panel (dropdown), and pressing the Left or Right arrow key will shift focus to the adjacent menu item.
+
+Links within the submenu panels are included in the tab order when the panel is open. They can also be navigated with the arrow keys.
+
+Pressing the Escape key closes the submenu and restores focus to the parent menu item.
+
 <table>
 <thead>
 <tr><th>Key</th><th>Action</th></tr>
@@ -97,4 +105,6 @@
 
 </tbody>
 </table>
+
+## Screen Reader Support
 
