@@ -112,6 +112,8 @@ Pressing the Escape key closes the submenu and restores focus to the parent menu
 
 ## Screen Reader Support
 
+The WAI-ARIA Roles, Properties and States used in this implementation are also based on the WAI-ARIA Disclosure Navigation Menu design pattern, so that it behaves better with screen reader users' expectations for global navigation. We don't use role="menu" for the menu container and role="menuitem" for each of the links therein, because if we do, assistive technology will no longer interpret the links as links, but instead, as menu items, and the links in our global navigation will no longer show up when a screen reader user executes a shortcut command to bring up a list of links in the page.
+
 ### ARIA Properties and States
 
 <table>
