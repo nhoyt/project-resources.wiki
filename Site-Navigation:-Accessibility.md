@@ -4,11 +4,11 @@ The navigation component supports keyboard interaction modeled after the behavio
 
 The implementation also adds a few keyboard enhancements using cursor keys which are based on users' expectations for the behavior of menus as described in the [ARIA Menu or Menu Bar pattern](https://w3c.github.io/aria-practices/#menu).
 
-When one of the menu items has focus, pressing the Enter key, Spacebar, Down Arrow or Up Arrow will open the submenu panel (dropdown), and pressing the Left or Right arrow key will shift focus to the adjacent (previous or next) menu item.
+When one of the menu items has focus, pressing the `Enter` key, `Spacebar`, `Down Arrow` or `Up Arrow` will open the submenu panel (dropdown), and pressing the `Left Arrow` or `Right Arrow` key will shift focus to the adjacent (previous or next) menu item.
 
-Links within the submenu panels are included in the tab order when the panel is open. They can also be navigated with the cursor keys (Down Arrow, Up Arrow, Home and End).
+Links within the submenu panels are included in the tab order when the panel is open. They can also be navigated with the cursor keys `Down Arrow`, `Up Arrow`, `Home` and `End`.
 
-Pressing the Escape key closes the submenu and restores focus to the parent menu item.
+Pressing the `Escape` key closes the submenu and restores focus to the parent menu item.
 
 ### Implementation Details
 
