@@ -1,6 +1,6 @@
 ## Activation Keys
 
-If focus is on 
+If focus is on a top-level button and
 
 <table>
 <thead>
