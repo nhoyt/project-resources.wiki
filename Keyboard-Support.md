@@ -1,0 +1,101 @@
+## Activation Keys
+
+If focus is on 
+
+<table>
+<thead>
+<tr><th>Key</th><th>Action</th></tr>
+</thead>
+<tbody>
+<tr>
+<td>Tab<br>Shift&nbsp;+&nbsp;Tab</td>
+<td>Moves keyboard focus among top-level buttons, and if a dropdown is open, into and through links in the dropdown.</td>
+</tr>
+
+<tr>
+<td>Space or Enter</td>
+<td>
+<ul>
+<li>If focus is on a disclosure button, activates the button, which toggles the visibility of the dropdown.</li>
+<li>If focus is on a link:
+<ul>
+<li>If any link has `aria-current` set, removes it.</li>
+<li>Sets `aria-current="page"` on the focused link.</li>
+<li>Activates the focused link.</li>
+</ul>
+</li>
+</ul>
+</td>
+</tr>
+
+<tr>
+<td>Escape</td>
+<td>If a dropdown is open, closes it and sets focus on the button that controls that dropdown.</td>
+</tr>
+
+<tr>
+<td>Down Arrow</td>
+<td>
+<ul>
+<li>If focus is on a button and its dropdown is collapsed, opens the dropdown and moves focus to the first link in the dropdown.</li>
+<li>If focus is on a button and its dropdown is expanded, moves focus to the first link in the dropdown.</li>
+<li>If focus is on a link, and it is not the last link, moves focus to the next link.</li>
+</ul>
+</td>
+</tr>
+
+<tr>
+<td>Up Arrow</td>
+<td>
+<ul>
+<li>If focus is on a button and its dropdown is collapsed, opens the dropdown and moves focus to the last link in the dropdown.</li>
+<li>If focus is on a button and its dropdown is expanded, moves focus to the last link in the dropdown.</li>
+<li>If focus is on a link, and it is not the first link, moves focus to the previous link.</li>
+</ul>
+</td>
+</tr>
+
+<tr>
+<td>Right Arrow</td>
+<td>
+<ul>
+<li>If focus is on a button and its dropdown is collapsed, moves focus to the next button.</li>
+<li>If focus is on a button and its dropdown is expanded, closes the dropdown and moves focus to the next button.</li>
+<li>If focus is on a link in a dropdown, closes the dropdown and moves focus to the next button.</li>
+</ul>
+</td>
+</tr>
+
+<tr>
+<td>Left Arrow</td>
+<td>
+<ul>
+<li>If focus is on a button and its dropdown is collapsed, moves focus to the previous button.</li>
+<li>If focus is on a button and its dropdown is expanded, closes the dropdown and moves focus to the previous button.</li>
+<li>If focus is on a link in a dropdown, closes the dropdown and moves focus to the previous button.</li>
+</ul>
+</td>
+</tr>
+
+<tr>
+<td>Home (optional)</td>
+<td>
+<ul>
+<li>If focus is on a button, and it is not the first button, moves focus to the first button.</li>
+<li>If focus is on a link, and it is not the first link, moves focus to the first link.</li>
+</ul>
+</td>
+</tr>
+
+<tr>
+<td>End (optional)</td>
+<td>
+<ul>
+<li>If focus is on a button, and it is not the last button, moves focus to the last button.</li>
+<li>If focus is on a link, and it is not the last link, moves focus to the last link.</li>
+</ul>
+</td>
+</tr>
+
+</tbody>
+</table>
