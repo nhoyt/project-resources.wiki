@@ -56,7 +56,7 @@
 
 <tr>
 <td>close the dropdown and move focus to the previous menu button</td>
-<td><em>left-arrow</em></td>
+<td><em>shift-tab</em> or <em>left-arrow</em></td>
 </tr>
 
 <tr>
