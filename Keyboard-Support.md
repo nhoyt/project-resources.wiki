@@ -79,7 +79,7 @@
 
 <tr>
 <td>focus is on a menu link <strong>and it is</strong> the first link</td>
-<td>move focus to the menu button that controls the dropdown menu</td>
+<td>move focus to the menu button that controls the dropdown menu, leaving the dropdown menu open</td>
 <td><em>shift-tab</em></td>
 </tr>
 
