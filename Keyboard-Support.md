@@ -60,13 +60,13 @@
 </tr>
 
 <tr>
-<td>focus is on a menu link</td>
+<td rowspan="2">focus is on a menu link</td>
 <td>move focus to the next link</td>
 <td><em>tab</em> or <em>down-arrow</em></td>
 </tr>
 
 <tr>
-<td>focus is on a menu link</td>
+<!--td>focus is on a menu link</td-->
 <td>move focus to the previous link</td>
 <td><em>shift-tab</em> or <em>up-arrow</em></td>
 </tr>
