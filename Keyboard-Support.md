@@ -60,14 +60,27 @@
 </tr>
 
 <tr>
-<td rowspan="2">focus is on a menu link</td>
+<td>focus is on a menu link <strong>and it is not</strong> the last link</td>
 <td>move focus to the next link</td>
 <td><em>tab</em> or <em>down-arrow</em></td>
 </tr>
 
 <tr>
+<td>focus is on a menu link <strong>and it is not</strong> the first link</td>
 <td>move focus to the previous link</td>
 <td><em>shift-tab</em> or <em>up-arrow</em></td>
+</tr>
+
+<tr>
+<td>focus is on a menu link <strong>and it is</strong> the last link</td>
+<td>close the dropdown menu and move focus to the next menu button</td>
+<td><em>tab</em></td>
+</tr>
+
+<tr>
+<td>focus is on a menu link <strong>and it is</strong> the first link</td>
+<td>move focus to the menu button that controls the dropdown menu</td>
+<td><em>shift-tab</em></td>
 </tr>
 
 
