@@ -12,17 +12,13 @@
 </tr>
 
 <tr>
+<td>a dropdown menu is open</td>
+<td>close the dropdown menu and move focus to the button that controls that menu</td>
+<td><em>escape</em></td>
+</tr>
+
+<tr>
 <td rowspan="4">focus is on a menu button <strong>and</strong> its dropdown menu is collapsed</td>
-<td>open the dropdown and move focus to the first menu item</td>
-<td><em>down-arrow</em></td>
-</tr>
-
-<tr>
-<td>open the dropdown and move focus to the last menu item</td>
-<td><em>up-arrow</em></td>
-</tr>
-
-<tr>
 <td>move focus to the next button</td>
 <td><em>tab</em> or <em>right-arrow</em></td>
 </tr>
@@ -30,6 +26,16 @@
 <tr>
 <td>move focus to the previous button</td>
 <td><em>shift-tab</em> or <em>left-arrow</em></td>
+</tr>
+
+<tr>
+<td>open the dropdown and move focus to the first menu item</td>
+<td><em>down-arrow</em></td>
+</tr>
+
+<tr>
+<td>open the dropdown and move focus to the last menu item</td>
+<td><em>up-arrow</em></td>
 </tr>
 
 <tr>
@@ -51,12 +57,6 @@
 <tr>
 <td>close the dropdown and move focus to the previous menu button</td>
 <td><em>left-arrow</em></td>
-</tr>
-
-<tr>
-<td>a dropdown menu is open</td>
-<td>close the dropdown menu and move focus to the button that controls that menu</td>
-<td><em>escape</em></td>
 </tr>
 
 <tr>
