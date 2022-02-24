@@ -38,7 +38,7 @@
 <tr>
 <td rowspan="4">focus is on a menu button <strong>and</strong> its dropdown menu is expanded</td>
 <td>move focus to the first menu item in the dropdown menu</td>
-<td><em>down-arrow</em></td>
+<td><em>tab</em> or <em>down-arrow</em></td>
 </tr>
 
 <tr>
@@ -61,14 +61,14 @@
 
 <tr>
 <td>focus is on a menu link</td>
-<td>navigate to the next link</td>
+<td>move focus to the next link</td>
 <td><em>tab</em> or <em>down-arrow</em></td>
 </tr>
 
 <tr>
 <td>focus is on a menu link</td>
-<td>activate/follow the link</td>
-<td><em>enter</em> or <em>spacebar</em></td>
+<td>move focus to the previous link</td>
+<td><em>shift-tab</em> or <em>up-arrow</em></td>
 </tr>
 
 </tbody>
