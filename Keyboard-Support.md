@@ -13,13 +13,13 @@
 
 <tr>
 <td>focus is on a menu button <strong>and</strong> its dropdown menu is collapsed</td>
-<td>navigate to the first menu item in the dropdown menu</td>
+<td>move focus to the first menu item in the dropdown menu</td>
 <td><em>down-arrow</em></td>
 </tr>
 
 <tr>
 <td>focus is on a menu button <strong>and</strong> its dropdown menu is collapsed</td>
-<td>navigate to the last menu item in the dropdown menu</td>
+<td>move focus to the last menu item in the dropdown menu</td>
 <td><em>up-arrow</em></td>
 </tr>
 
