@@ -1,4 +1,21 @@
-## Activation Keys
+
+### As a keyboard-only user…
+<table>
+<thead>
+<tr><th>when focus is on a…</th><th>I want to…</th><th>by pressing…</th></tr>
+</thead>
+<tbody>
+<tr>
+<td>menu button</td>
+<td>expand its dropdown menu</td>
+<td><em>enter</em> or <em>spacebar</em></td>
+</tr>
+
+
+</tbody>
+</table>
+
+
 
 If focus is on a top-level button and
 
