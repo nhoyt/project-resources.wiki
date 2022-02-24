@@ -1,3 +1,4 @@
+The [web-illinois/toolkit](https://github.com/web-illinois/toolkit) `il-nav` component and its related sub-components support the keyboard interaction model described in the [WAI-ARIA Navigation Menu design pattern](https://w3c.github.io/aria-practices/examples/disclosure/disclosure-navigation.html), which respects users' general expectations for the behavior of links in a global navigation menu.
 
 ### As a keyboard-only user…
 <table>
