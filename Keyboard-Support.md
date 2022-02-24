@@ -11,6 +11,34 @@
 <td><em>enter</em> or <em>spacebar</em></td>
 </tr>
 
+</tbody>
+</table>
+
+
+
+### As a keyboard-only user…
+<table>
+<thead>
+<tr><th>when…</th><th>I want to…</th><th>by pressing…</th></tr>
+</thead>
+<tbody>
+<tr>
+<td>focus is on a menu button <strong>and</strong> its dropdown menu is expanded</td>
+<td>navigate to the first menu item in the dropdown</td>
+<td><em>tab</em> or <em>down-arrow</em></td>
+</tr>
+
+<tr>
+<td>focus is on a menu button</td>
+<td>expand its dropdown menu</td>
+<td><em>enter</em> or <em>spacebar</em></td>
+</tr>
+
+<tr>
+<td>focus is on a menu link</td>
+<td>activate/follow the link</td>
+<td><em>enter</em> or <em>spacebar</em></td>
+</tr>
 
 </tbody>
 </table>
