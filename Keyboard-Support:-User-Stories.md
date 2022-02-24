@@ -1,6 +1,6 @@
 The [web-illinois/toolkit](https://github.com/web-illinois/toolkit) `il-nav` component and its related sub-components support the keyboard interaction model described in the [WAI-ARIA Navigation Menu design pattern](https://w3c.github.io/aria-practices/examples/disclosure/disclosure-navigation.html), which respects users' general expectations for the behavior of links in a global navigation menu.
 
-The following table presents the behaviors of this keyboard interaction model as a series of `user stories` that highlight (1) where keyboard focus currently is within the navigation menu and/or the state of an associated dropdown menu, and (2) given those, what results can be obtained by pressing various keys.
+The following table provides details on the behaviors of this keyboard interaction model as a series of `user stories` that highlight (1) where keyboard focus currently is within the navigation menu and/or the state of an associated dropdown menu, and (2) given those conditions, what results can be obtained by pressing various keys.
 
 ### As a keyboard-only user…
 <table>
