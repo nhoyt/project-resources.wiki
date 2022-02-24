@@ -19,6 +19,12 @@
 
 <tr>
 <td>focus is on a menu link</td>
+<td>navigate to the next link</td>
+<td><em>tab</em> or <em>down-arrow</em></td>
+</tr>
+
+<tr>
+<td>focus is on a menu link</td>
 <td>activate/follow the link</td>
 <td><em>enter</em> or <em>spacebar</em></td>
 </tr>
@@ -28,7 +34,6 @@
 
 
 
-If focus is on a top-level button and
 
 <table>
 <thead>
