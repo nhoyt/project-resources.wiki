@@ -54,7 +54,7 @@
 </tr>
 
 <tr>
-<td>focus is on a menu button and its dropdown menu is expanded <strong>or</strong> is on a menu item in a dropdown menu</td>
+<td>a dropdown menu is open</td>
 <td>close the dropdown menu and move focus to the button that controls that menu</td>
 <td><em>escape</em></td>
 </tr>
