@@ -60,6 +60,12 @@
 </tr>
 
 <tr>
+<td>focus is on a menu link</td>
+<td>activate the focused link</td>
+<td><em>enter</em> or <em>spacebar</em></td>
+</tr>
+
+<tr>
 <td>focus is on a menu link <strong>and it is not</strong> the last link</td>
 <td>move focus to the next link</td>
 <td><em>tab</em> or <em>down-arrow</em></td>
@@ -82,8 +88,6 @@
 <td>move focus to the menu button that controls the dropdown menu, leaving the dropdown menu open</td>
 <td><em>shift-tab</em></td>
 </tr>
-
-
 
 </tbody>
 </table>
