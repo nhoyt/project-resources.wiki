@@ -49,14 +49,14 @@
 
 <tr>
 <!--td>focus is on a menu button <strong>and</strong> its dropdown menu is expanded</td-->
-<td>navigate to the first menu item in the dropdown menu</td>
-<td><em>tab</em> or <em>down-arrow</em></td>
+<td>close the dropdown and move focus to the next menu button</td>
+<td><em>right-arrow</em></td>
 </tr>
 
 <tr>
 <!--td>focus is on a menu button <strong>and</strong> its dropdown menu is expanded</td-->
-<td>navigate to the first menu item in the dropdown menu</td>
-<td><em>tab</em> or <em>down-arrow</em></td>
+<td>close the dropdown and move focus to the previous menu button</td>
+<td><em>left-arrow</em></td>
 </tr>
 
 <tr>
