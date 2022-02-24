@@ -12,12 +12,6 @@
 </tr>
 
 <tr>
-<td>focus is anywhere within the menu system <strong>and</strong> a dropdown menu is expanded</td>
-<td>close the dropdown menu and move focus to the button that controls that menu</td>
-<td><em>escape</em></td>
-</tr>
-
-<tr>
 <td rowspan="4">focus is on a menu button <strong>and</strong> its dropdown menu is collapsed</td>
 <td>open the dropdown and move focus to the first menu item</td>
 <td><em>down-arrow</em></td>
@@ -57,6 +51,12 @@
 <tr>
 <td>close the dropdown and move focus to the previous menu button</td>
 <td><em>left-arrow</em></td>
+</tr>
+
+<tr>
+<td>focus is on a menu button and its dropdown menu is expanded <strong>or</strong> is on a menu item in a dropdown menu</td>
+<td>close the dropdown menu and move focus to the button that controls that menu</td>
+<td><em>escape</em></td>
 </tr>
 
 <tr>
