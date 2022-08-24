@@ -24,7 +24,7 @@ Web pages made up of HTML, CSS and JavaScript started out as relatively simple c
 
 Because of this evolution, it is easy for developers to think that navigation menus should behave like menus in standalone applications. However, going back to the previously mentioned factor of context, it is important to remember that navigation menus differ from application menus in one important aspect: they typically consist entirely of links to other web pages, whereas application menus offer menu items that, when activated, perform actions related to features of the application.	
 
-For this reason, the WAI-ARIA description of the Disclosure Navigation Menu example points out in its introduction:	
+For this reason, the WAI-ARIA description of the [Example Disclosure Navigation Menu](https://www.w3.org/WAI/ARIA/apg/example-index/disclosure/disclosure-navigation.html) points out in its introduction:	
 
 “Although this example uses the word ‘menu’ in the colloquial sense to refer to a set of navigation links, it does not use the WAI-ARIA menu role. That is because the menu and menubar roles require complex functionality, such as composite widget focus management and first-character navigation, that is unnecessary for typical site navigation.”	
 
