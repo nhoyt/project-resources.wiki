@@ -1,4 +1,4 @@
-This wiki contains mainly planning documents for various projects.
+This wiki contains web accessibility documents for various projects.
 
 ## Table of Contents
 
