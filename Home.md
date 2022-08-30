@@ -3,7 +3,7 @@ This wiki contains mainly planning documents for various projects.
 ## Table of Contents
 
 ### Navigation Menus: Design and Implementation Details
-* [Accessible Navigation Menus: Keyboard Interactions](wiki/Accessible-Navigation-Menus:-Keyboard-Interactions)
+* [Accessible Navigation Menus: Keyboard Support](wiki/Accessible-Navigation-Menus:-Keyboard-Support)
 * [Building Accessible Navigation Menus](wiki/Building-Accessible-Navigation-Menus)
 
 ### Navigation Menu Components: Agile/TDD
