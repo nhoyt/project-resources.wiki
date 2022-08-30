@@ -2,8 +2,11 @@ This wiki contains mainly planning documents for various projects.
 
 ## Table of Contents
 
-### Navigation Menu Components: Implementation Details
-* [Accessible Navigation Menus](wiki/Accessible-Navigation-Menus)
+### Navigation Menus: Design Rationales and Implementation Details
+* [Why Accessible Navigation Menus](wiki/Accessible-Navigation-Menus)
+* [Building Accessible Navigation Menus](wiki/Building-Accessible-Navigation-Menus)
+
+### Navigation Menu Components: Agile/TDD
 * [Interaction Model: User Stories](wiki/Interaction-Model:-User-Stories)
 * [Pointing Device Support](wiki/Pointing-Device-Support)
 
