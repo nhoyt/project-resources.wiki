@@ -2,7 +2,7 @@ This wiki contains mainly planning documents for various projects.
 
 ## Table of Contents
 
-### Navigation Menus: Design Rationales and Implementation Details
+### Navigation Menus: Design and Implementation Details
 * [Accessible Navigation Menus: Keyboard Interactions](wiki/Accessible-Navigation-Menus:-Keyboard-Interactions)
 * [Building Accessible Navigation Menus](wiki/Building-Accessible-Navigation-Menus)
 
