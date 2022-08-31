@@ -47,7 +47,7 @@ Before looking at those guidelines, let us define some menu-related terms used i
 
 The main concept behind the disclosure pattern is that an interactive element, typically a button, toggles the visibility of additional content. The button's label (or the link text of an anchor with role="button") describes this additional content.
 
-A native example of this pattern that is built in to HTML is the 'details' element, whose first child element is the 'summary' element, which has disclosure button behavior. The following is an example of this:
+A native example of this pattern that is built in to HTML is the 'details' element. Its first child element should be the 'summary' element, which will then have disclosure button behavior. The following is an example of this:
 
 ```
 <details>
