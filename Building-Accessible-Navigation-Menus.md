@@ -69,5 +69,6 @@ When the disclosure pattern is used for navigation menus, each menu button (the 
 
 Additionally, each menu button will also need to be associated with an event listener for the 'click' event that shows or hides the button's submenu.
 
-In a nutshell, the two ARIA attributes listed above make scripting the show/hide behavior straightforward. The main actions that need to take place in the script are setting the value of 'aria-expanded' on the activated button, and then, via the 'aria-controls' attribute, determining which submenu should have its 'display' property toggled.
+In a nutshell, the two ARIA attributes listed above make scripting the show/hide behavior straightforward. The main actions that need to take place in the script are (1) toggle the value of 'aria-expanded' on the activated button, and then, (2) using the value of the button's 'aria-controls' attribute, get a reference to the button's submenu and toggle its 'display' property.
+
 
