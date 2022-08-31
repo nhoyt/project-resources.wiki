@@ -11,11 +11,11 @@ The main reasons for advocating these guidelines and APG patterns are:
 
 ## What Keyboard-Only Users Expect and Want
 
-Keyboard-only users, like most users, expect that interacting with navigation menus will be easy and intuitive. Additionally, keyboard-only users benefit from some means of jumping out of a submenu that does not seem to contain what they are looking for, rather than having to traverse all of the remaining items to get to the next menu button. In terms of affordance, this would be similar to what sighted pointing device users can do by simply moving the pointer out of a submenu and clicking on another menu button.
+Keyboard-only users, like most users, expect that interacting with navigation menus will be easy and intuitive. Additionally, keyboard-only users benefit from some means of jumping out of a submenu that does not seem to contain what they are looking for, rather than having to traverse all of the remaining items to get to the next menu button. This makes their user experience more like that of the user who can simply move the mouse pointer to the next button.
 
-Additionally, for keyboard-only uses, as for other users, the user experience is improved when it includes streamlined behaviors in the form of keyboard affordances that will relocate focus within the menu system to the next or previous parent menu button.
+An important factor in understanding what keyboard-only users expect is context. Because our focus is navigation menus on web pages, our context for these menus is HTML. Because navigation menus are hierarchical lists of links, and, by default, links are focusable and in the tab order, the clear expectation is that a keyboard-only user should be able to traverse the menu system using the Tab and Shift-Tab keys as they would any other links on the page.
 
-Another important factor in understanding what keyboard-only users expect is context. Because our focus is navigation menus on web pages, our context for these menus is HTML. Because navigation menus are hierarchical lists of links, and, by default, links are focusable and in the tab order, the clear expectation is that a keyboard-only user should be able to traverse the menu system using the Tab and Shift-Tab keys as they would any other links on the page.
+As mentioned above, the user experience for keyboard-only users can be improved when it includes streamlined behaviors in the form of keyboard affordances that will relocate focus within the menu system to the next or previous parent menu button.
 
 ## Getting Started: Accessibility Guidelines
 
