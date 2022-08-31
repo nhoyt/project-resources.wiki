@@ -37,7 +37,7 @@ Before looking at those guidelines, let us define some menu-related terms used i
 
 1. Use anchors ('a' elements) within simple menu items as links to other pages.
 
-1. Use anchors (with href="#" and role="button") or buttons ('button' elements) for menu buttons. [add link to ARIA role]
+1. Use buttons ('button' elements) or anchors with href="#" and role="button" for menu buttons.
 
 1. For menu button event handling, use the 'click' event as the trigger for an event listener. See [WCAG 2.1 Technique SCR35: Making actions keyboard accessible by using the onclick event of anchors and buttons](https://www.w3.org/WAI/WCAG21/Techniques/client-side-script/SCR35).
 
