@@ -47,7 +47,21 @@ Before looking at those guidelines, let us define some menu-related terms used i
 
 The main concept behind the disclosure pattern is that an interactive element, typically a button, toggles the visibility of additional content. The button's label (or the link text of an anchor with role="button") describes this additional content.
 
-A native example of this behavior that is built in to HTML is the 'details' element, whose first child element is the 'summary' element.
+A native example of this behavior that is built in to HTML is the 'details' element, whose first child element is the 'summary' element. The following is an example of this:
+
+```
+<details>
+  <summary>This is the summary content.</summary>
+  <p>This is the first paragraph of the details content, which is shown only when the summary "button" is activated.</p>
+  <p>This is the second paragraph of the details content.</p>
+</details>
+```
+
+<details>
+  <summary>This is the summary content.</summary>
+  <p>This is the first paragraph of the details content, which is shown only when the summary "button" is activated.</p>
+  <p>This is the second paragraph of the details content.</p>
+</details>
 
 When the disclosure pattern is used for navigation menus, each menu button (the interactive element that shows or hides a submenu) should have the following ARIA attributes:
 
