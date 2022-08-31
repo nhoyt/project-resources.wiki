@@ -29,19 +29,19 @@ Before looking at those guidelines, let us define some menu-related terms used i
 
 ### Basic Accessibility Guidelines
 
-1. Use HTML list containers (unordered lists: 'ul' elements) and list items ('li' elements) for menus. The navigation menu hierarchy can be expressed by nesting submenu 'ul' elements within 'li' elements.
+1. Use HTML list containers (unordered lists: 'ul' elements) and list items ('li' elements) for menus. The navigation menu hierarchy can be expressed by nesting submenu 'ul' elements within 'li' elements. See [WCAG 2.1, S.C. 1.3.1 Info and Relationships](https://www.w3.org/TR/WCAG22/#info-and-relationships).
 
-1. If the top-level menu container is one of the main site navigation menus on the page, you should indicate on the 'ul' element that it has the ARIA role of 'navigation' (role="navigation"). [add link to ARIA role]
+1. If the top-level menu container is one of the main site navigation menus on the page, you should indicate on the 'ul' element that it has the ARIA role of 'navigation' (role="navigation"). See [Navigation Landmark: ARIA Landmark Example](https://www.w3.org/WAI/ARIA/apg/example-index/landmarks/navigation.html).
 
-1. If there is more than one top-level menu with role="navigation", then each of them should also have the 'aria-label' attribute with a unique descriptive label in order for screen reader users to be able to tell them apart.
+1. If there is more than one top-level menu with role="navigation", then each of them should also have the 'aria-label' attribute with a unique descriptive label in order for screen reader users to be able to tell them apart. See [Navigation Landmark: ARIA Landmark Example](https://www.w3.org/WAI/ARIA/apg/example-index/landmarks/navigation.html).
 
 1. Use anchors ('a' elements) within simple menu items as links to other pages.
 
 1. Use anchors (with href="#" and role="button") or buttons ('button' elements) for menu buttons. [add link to ARIA role]
 
-1. For menu button event handling, use the 'click' event as the trigger for an event listener. [add link WCAG 2.1 SC]
+1. For menu button event handling, use the 'click' event as the trigger for an event listener. See [WCAG 2.1 Technique SCR35: Making actions keyboard accessible by using the onclick event of anchors and buttons](https://www.w3.org/WAI/WCAG21/Techniques/client-side-script/SCR35).
 
-1. Add an event handler to the web page that listens for the Escape key being pressed, and when this happens, close any submenu that is open. [add link WCAG 2.1 SC]
+1. Add an event handler to the web page that listens for the Escape key being pressed, and when this happens, close any submenu that is open. See [WCAG 2.1 S.C. 1.4.13 Content on Hover or Focus](https://www.w3.org/TR/WCAG22/#content-on-hover-or-focus).
 
 ## The Disclosure Pattern
 
