@@ -51,16 +51,16 @@ A native example of this behavior that is built in to HTML is the 'details' elem
 
 ```
 <details>
-  <summary>This is the summary content.</summary>
-  <p>This is the first paragraph of the details content, which is shown only when the summary "button" is activated.</p>
-  <p>This is the second paragraph of the details content.</p>
+  <summary>Summary content...</summary>
+  <p>Details content, shown or hidden when the summary "button" is activated.</p>
+  <p>More details content.</p>
 </details>
 ```
 
 <details>
-  <summary>This is the summary content.</summary>
-  <p>This is the first paragraph of the details content, which is shown only when the summary "button" is activated.</p>
-  <p>This is the second paragraph of the details content.</p>
+  <summary>Summary content...</summary>
+  <p>Details content, shown or hidden when the summary "button" is activated.</p>
+  <p>More details content.</p>
 </details>
 
 When the disclosure pattern is used for navigation menus, each menu button (the interactive element that shows or hides a submenu) should have the following ARIA attributes:
