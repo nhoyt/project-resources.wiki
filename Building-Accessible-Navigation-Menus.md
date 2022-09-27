@@ -54,13 +54,13 @@ A native example of this pattern that is built in to HTML is the 'details' eleme
 
 ```
 <details>
-  <summary>Details/Summary: Native HTML example of Disclosure Pattern</summary>
+  <summary>This is the summary button content. Activate to show details...</summary>
   <div>The details content is shown or hidden when the summary button is activated.</div>
   <div>Additional details content...</div>
 </details>
 ```
 <details>
-  <summary>Details/Summary: Native HTML example of Disclosure Pattern</summary>
+  <summary>This is the summary button content. Activate to show details...</summary>
   <div>The details content is shown or hidden when the summary button is activated.</div>
   <div>Additional details content...</div>
 </details>
