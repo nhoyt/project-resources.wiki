@@ -4,7 +4,7 @@ by M. Nicholas Hoyt
 
 This article will attempt to explain:
 1. some of the foundational web accessibility guidelines you should follow in building navigation menus;
-2. why you should base navigation menus you implement on the [Disclosure Navigation Menu Example](https://www.w3.org/WAI/ARIA/apg/example-index/disclosure/disclosure-navigation.html) as defined by the [ARIA Authoring Practices Guide](https://www.w3.org/WAI/ARIA/apg/) (APG); and
+2. why you should base the navigation menus you build on the [Disclosure Navigation Menu Example](https://www.w3.org/WAI/ARIA/apg/example-index/disclosure/disclosure-navigation.html) as defined by the [ARIA Authoring Practices Guide](https://www.w3.org/WAI/ARIA/apg/) (APG); and
 3. how to implement one or two simple keyboard enhancements borrowed from the [APG Menu | Menu bar](https://www.w3.org/WAI/ARIA/apg/patterns/menu/) pattern that can improve the usability of navigation menus.
 
 The main reasons for recommending these guidelines and APG patterns are:
