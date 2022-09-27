@@ -59,7 +59,7 @@ A native example of this pattern that is built in to HTML is the 'details' eleme
   <p>You can add as much details content as you want...</p>
 </details>
 ```
-<details>
+<details style="border: 1px solid #f00">
   <summary>This is the summary button content. Activate to show details...</summary>
   <p>This is the details content, which is shown or hidden when the summary button is activated.</p>
   <p>You can add as much details content as you want...</p>
