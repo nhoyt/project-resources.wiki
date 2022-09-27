@@ -55,16 +55,16 @@ A native example of this pattern that is built in to HTML is the 'details' eleme
 ```
 <details>
   <summary>This is the summary button content. Activate to show details...</summary>
-  <p>This is the details content, exclusive of the summary content. It is<br>
-  shown or hidden when the summary button is activated.</p>
+  <p>This is the details content, exclusive of the summary content.<br>
+  It is shown or hidden when the summary button is activated.</p>
 </details>
 ```
 <hr>
 <details style="border: 1px solid #f00">
   <summary>This is the summary button content. Activate to show details...</summary>
   <br>
-  <p>&nbsp;&nbsp;&nbsp;This is the details content, exclusive of the summary content. It is<br>
-  shown or hidden when the summary button is activated.</p>
+  <p>&nbsp;&nbsp;&nbsp;This is the details content, exclusive of the summary content.<br>
+  &nbsp;&nbsp;&nbsp;It is shown or hidden when the summary button is activated.</p>
 </details>
 <hr>
 
