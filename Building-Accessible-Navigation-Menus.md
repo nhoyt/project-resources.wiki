@@ -8,9 +8,9 @@ This article will attempt to explain:
 3. how to implement one or two simple keyboard enhancements borrowed from the [APG Menu | Menu bar](https://www.w3.org/WAI/ARIA/apg/patterns/menu/) pattern that can improve the usability of navigation menus.
 
 The main reasons for recommending these guidelines and APG patterns are:
-1. Simplification: HTML and the DOM Event model provide basic keyboard interactivity and structural semantics that support navigation menus if you know what they are and how to use them;
-1. Best practices for accessibility: the keyboard interaction model based on the [Disclosure (Show/Hide) Pattern](https://www.w3.org/WAI/ARIA/apg/patterns/disclosure/) and the Disclosure Navigation Menu Example is the closest match for the expectations of keyboard-only users for interacting with navigation menus; and
-1. Enhanced usability: the added keyboard enhancements from the Menu pattern improve discoverability and efficiency of navigation.
+1. Simplification: HTML and the DOM Event model provide basic keyboard interactivity and structural semantics that support navigation menus if you know what they are and how to use them.
+1. Best practices for accessibility: The keyboard interaction model based on the [Disclosure (Show/Hide) Pattern](https://www.w3.org/WAI/ARIA/apg/patterns/disclosure/) and the Disclosure Navigation Menu Example is the closest match for the expectations of keyboard-only users for interacting with navigation menus.
+1. Enhanced usability: The added keyboard enhancements from the Menu pattern improve discoverability and efficiency of navigation.
 
 ## What Keyboard-Only Users Expect and Want
 
