@@ -55,14 +55,14 @@ A native example of this pattern that is built in to HTML is the 'details' eleme
 ```
 <details>
   <summary>Details/Summary: Native HTML example of Disclosure Pattern</summary>
-  <div>Details content, shown or hidden when the summary "button" is activated.</div>
-  <div>More details content.</div>
+  <div>The `details` content is shown or hidden when the `summary` button is activated.</div>
+  <div>Additional details content...</div>
 </details>
 ```
 <details>
-  <summary>Summary content...</summary>
-  <div>Details content, shown or hidden when the summary "button" is activated.</div>
-  <div>More details content.</div>
+  <summary>Details/Summary: Native HTML example of Disclosure Pattern</summary>
+  <div>The `details` content is shown or hidden when the `summary` button is activated.</div>
+  <div>Additional details content...</div>
 </details>
 
 When the disclosure pattern is used for navigation menus, each menu button (the interactive element that shows or hides a submenu) should have the following ARIA attributes:
