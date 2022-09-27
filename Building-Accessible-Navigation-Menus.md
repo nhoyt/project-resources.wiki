@@ -54,7 +54,7 @@ A native example of this pattern that is built in to HTML is the 'details' eleme
 
 ```
 <details>
-  <summary>Summary content...</summary>
+  <summary>Details/Summary: Native HTML example of Disclosure Pattern</summary>
   <div>Details content, shown or hidden when the summary "button" is activated.</div>
   <div>More details content.</div>
 </details>
