@@ -70,6 +70,18 @@ Modern HTML has a native element that utilizes this behavior: the 'details' elem
 
 ## Disclosure Navigation Menu
 
+For website navigation menus, the disclosure navigation menu pattern provides what keyboard-only users expect: Tabbing through menu lists and pressing Enter or Spacebar to activate a menu item (i.e., either a menu button that expands or collapses a submenu, or a menu item link that takes you to another page).
+
+The key concepts for this pattern are ‘toggling’ and 'tabbing': menu buttons toggle the visibility of their submenus, and the primary keyboard interaction for the traversal of menus and submenus is tabbing.
+
 ## Keyboard Enhancements
+
+Although the Disclosure Navigation Menu implementation as described in the WAI-ARIA APG 1.2 example/specification uses Arrow keys for navigating within menus in the same way that Tab and Shift-Tab are used, there is a simple enhancement borrowed from the ARIA Menu/Menubar pattern that can provide a couple of convenient shortcuts for keyboard users navigating lengthy submenus.
+
+When the top-level menu button orientation is horizontal and you are within a submenu, the Up- and Down-Arrow keys function exactly like the Shift-Tab  and Tab keys do: they move focus to the previous or next menu item. In contrast to this, the Left- and Right-Arrow keys now act as shortcut keys to take you directly to the previous or next parent item in the hierarchy.
+
+When the top-level menu button orientation is vertical and you are within a  submenu, the arrow key functions are reversed: the Left- and Right-Arrow keys move focus to the previous or next menu item, and the Up- and Down-Arrow keys act as shortcut keys to take you directly to the previous or next parent item in the hierarchy.
+
+Without this keyboard enhancement/shortcut, you have to use Tab/Shift-Tab or the Arrow keys sequentially through an entire submenu to get to the next (or previous) top-level menu button, unless you use the Escape key to close the submenu and place focus on its menu button.
 
 ## Conclusions
