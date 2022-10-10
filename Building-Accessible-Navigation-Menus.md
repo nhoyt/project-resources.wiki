@@ -1,5 +1,3 @@
-# Building Accessible Navigation Menus
-
 by M. Nicholas Hoyt
 
 ## Introduction
